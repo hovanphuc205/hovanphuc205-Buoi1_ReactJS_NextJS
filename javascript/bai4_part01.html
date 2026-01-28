@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Tip Calculator</title>
+</head>
+
+<body>
+    <script>
+
+        let money, tip, total;
+
+
+        money = 275;
+        tip = (money >= 50 && money <= 300) ? money * 0.15 : money * 0.2;
+        total = money + tip;
+        console.log(`The bill was ${money}, the tip was ${tip}, and the total value ${total}`);
+
+
+        money = 40;
+        tip = (money >= 50 && money <= 300) ? money * 0.15 : money * 0.2;
+        total = money + tip;
+        console.log(`The bill was ${money}, the tip was ${tip}, and the total value ${total}`);
+
+
+        money = 430;
+        tip = (money >= 50 && money <= 300) ? money * 0.15 : money * 0.2;
+        total = money + tip;
+        console.log(`The bill was ${money}, the tip was ${tip}, and the total value ${total}`);
+    </script>
+</body>
+
+</html>
